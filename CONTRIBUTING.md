@@ -179,7 +179,7 @@ Every PR that you open will be pre-filled with the [template](./.github/PULL_REQ
     - If your PR is not meant to be merged right away then you use the label **"do not merge"**.
 - Code review of the Pull Request:
     - Ensure all quality gates pass before requesting review
-    - All PRs will assign the `CODEOWNERS` (`@kununu/backend-libraries`) team members as code reviewers.
+    - All PRs will assign the `CODEOWNERS` (`@kununu/kun-backend-libraries`) team members as code reviewers.
     - You can also add additional people for code review.
     - If your PR is a draft then convert it to a regular PR.
     - Remove the label **"work in progress"** if you have added it before.
